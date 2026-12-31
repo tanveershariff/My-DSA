@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanveershariff/My-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/tanveershariff/My-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/tanveershariff/My-DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/tanveershariff/My-DSA/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/tanveershariff/My-DSA/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/tanveershariff/My-DSA/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/tanveershariff/My-DSA/tree/master/0485-max-consecutive-ones) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/tanveershariff/My-DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanveershariff/My-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/tanveershariff/My-DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/tanveershariff/My-DSA/tree/master/0229-majority-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/tanveershariff/My-DSA/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/tanveershariff/My-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/tanveershariff/My-DSA/tree/master/0567-permutation-in-string) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/tanveershariff/My-DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/tanveershariff/My-DSA/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/tanveershariff/My-DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/tanveershariff/My-DSA/tree/master/0229-majority-element-ii) |
 ## Quicksort
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/tanveershariff/My-DSA/tree/master/0229-majority-element-ii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/tanveershariff/My-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 ## Matrix
 |  |
@@ -164,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tanveershariff/My-DSA/tree/master/0005-longest-palindromic-substring) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/tanveershariff/My-DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
