@@ -1,9 +1,9 @@
 class Solution {
-    public void swap(int a, int b) {
-        int t = a;
-        a = b;
-        b = t;
-    }
+    // public void swap(int a, int b) {
+    //     int t = a;
+    //     a = b;
+    //     b = t;
+    // }
     public void sortColors(int[] nums) {
         int mid =0;
         int low = 0;
