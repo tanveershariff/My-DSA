@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanveershariff/My-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/tanveershariff/My-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/tanveershariff/My-DSA/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/tanveershariff/My-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/tanveershariff/My-DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
@@ -172,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/tanveershariff/My-DSA/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tanveershariff/My-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
